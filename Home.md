@@ -27,12 +27,12 @@ Setup connection to board and defaults for servos.
 `int main() {`  
     `piServo servo(0x40);`  
     `servo.begin(0x40);`  
-    `servo.setPWMFreq(50);`
-    `servo.setAngle(0);`
-    `delay(1000);`
-    `servo.setAngle(-90);`
-    `delay(1000);`
-    `servo.setAngle(90);`
-    `delay(1000);`
-    `servo.setAngle(0);`
-`}`
+    `servo.setPWMFreq(50);`  
+    `servo.setAngle(0);`  
+    `delay(1000);`  
+    `servo.setAngle(-90);`  
+    `delay(1000);`  
+    `servo.setAngle(90);`  
+    `delay(1000);`  
+    `servo.setAngle(0);`  
+`}`  
