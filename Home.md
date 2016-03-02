@@ -20,13 +20,13 @@ Setup connection to board and defaults for servos.
 **setAngle(_pin_, _angle_)** where _pin_ is the servo connection to the board and _angle_ is the angle +-90.  
 **overidePin(_pin_, _min_, _max_)**  where _pin_ is the servo connection to the board, _min_ and _max_ are PWM settings.
 
-Here is some sample code:
-`#include "piServo.h"`
-`#include "wiringPi.h"`
+Here is some sample code:  
+`#include "piServo.h"`  
+`#include "wiringPi.h"`  
 
-`int main() {`
-    `piServo servo(0x40);`
-    `servo.begin(0x40);`
+`int main() {`  
+    `piServo servo(0x40);`  
+    `servo.begin(0x40);`  
     `servo.setPWMFreq(50);`
     `servo.setAngle(0);`
     `delay(1000);`
