@@ -8,7 +8,7 @@ This library contains one Class:
 piServo(_void_)  
 piServo(_addr_) where _addr_ is the boards I2C address.
 
-The following functions are available: 
+The following functions are available:  
 begin(void)  
 begin(addr)  where addr is the boards I2C address.  
 begin(addr, min, max)  where addr is the boards I2C address, min and max are PWM settings.  
