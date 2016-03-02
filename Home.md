@@ -21,8 +21,8 @@ Setup connection to board and defaults for servos.
 **overidePin(_pin_, _min_, _max_)**  where _pin_ is the servo connection to the board, _min_ and _max_ are PWM settings.
 
 ### Here is some sample code:  
-`    #include "piServo.h"  `
-    `#include "wiringPi.h"  `
+`    #include "piServo.h"  
+    #include "wiringPi.h"  
 
     `int main() {  `
         `piServo servo(0x40);  `
