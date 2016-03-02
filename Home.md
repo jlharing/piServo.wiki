@@ -5,8 +5,8 @@ Version History
 Initial Public release.
 
 This library contains one Class:  
-piServo(void)  
-piServo(addr) where addr is the boards I2C address.
+piServo(_void_)  
+piServo(_addr_) where addr is the boards I2C address.
 
 
 
