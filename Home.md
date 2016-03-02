@@ -17,5 +17,23 @@ Setup connection to board and defaults for servos.
 **setPWMMFreq(_freq_)** where _freq_ is the PWM cycle frequency.  
 **setPWM(_pin_, _on_, _off_)**  where _pin_ is the servo connection to the board, _on_ and _off_ are start and stop points of + phase of cycle.  
 **setPin(_pin_, _num_)**  where _pin_ is the servo connection to the board and _num_ is the PWM value.  
-setAngle(pin, angle) where pin is the servo connection to the board and angle is the angle +-90.  
+**setAngle(_pin_, _angle_)** where _pin_ is the servo connection to the board and _angle_ is the angle +-90.  
 **overidePin(_pin_, _min_, _max_)**  where _pin_ is the servo connection to the board, _min_ and _max_ are PWM settings.
+
+Here is some sample code:
+``#include "piServo.h"``
+`#include "wiringPi.h"`
+
+``int main() {``
+    ``piServo servo(0x40);``
+    
+    ``servo.begin(0x40);``
+    `servo.setPWMFreq(50);`
+    `servo.setAngle(0);`
+    `delay(1000);`
+    `servo.setAngle(-90);`
+    `delay(1000);`
+    `servo.setAngle(90);`
+    `delay(1000);`
+    `servo.setAngle(0);`
+``}``
