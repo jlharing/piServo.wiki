@@ -22,17 +22,17 @@ Setup connection to board and defaults for servos.
 
 ### Here is some sample code:  
 `    #include "piServo.h"  `
-`    #include "wiringPi.h"`  
+    `#include "wiringPi.h"  `
 
-`    int main() {`  
-    `    piServo servo(0x40);`  
-    `    servo.begin(0x40);`  
-    `    servo.setPWMFreq(50);`  
-    `    servo.setAngle(0);`  
-    `    delay(1000);`  
-    `    servo.setAngle(-90);`  
-    `    delay(1000);`  
-    `    servo.setAngle(90);`  
-    `    delay(1000);`  
-    `    servo.setAngle(0);`  
-`    }`  
+    `int main() {  `
+        `piServo servo(0x40);  `
+        `servo.begin(0x40);  `
+        `servo.setPWMFreq(50);  `
+        `servo.setAngle(0);  `
+        `delay(1000);  `
+        `servo.setAngle(-90);  `
+        `delay(1000);  `
+        `servo.setAngle(90);  `
+        `delay(1000);  `
+        `servo.setAngle(0);  `
+    `}  `
