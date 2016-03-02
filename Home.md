@@ -1,4 +1,4 @@
-Welcome to the piServo wiki!
+# Welcome to the piServo wiki!
 
 Version History  
 1.0.0 - 3/1/2016  
